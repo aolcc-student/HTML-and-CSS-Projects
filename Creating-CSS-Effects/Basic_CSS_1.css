@@ -1,0 +1,16 @@
+p {
+	color: purple;
+	text-align: center;
+}
+body {
+	font-family: 'Poppins', sans-serif;
+}
+.hover-image {
+    width: 250px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.hover-image:hover {
+    transform: scale(1.2);
+}
