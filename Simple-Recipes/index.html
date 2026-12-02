@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Recipes</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li class="dropdown">
+            <a href="#recipes">Recipes</a>
+    <div class="dropdown-menu">
+            <a href="#pizza">Homemade Pizza</a>
+            <a href="#pasta">Chicken Pasta</a>
+    </div>
+</li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home">
+        <h1>Simple Recipes</h1>
+    </header>
+<section id="recipes">
+        <h2>Featured Recipes</h2>
+    <div>
+        <h3 id="pizza">Easy Homemade Pizza</h3>
+        <img src="images/homemadepizza.jpg" alt="Homemade Pizza">
+        <p>Learn how to make a delicious homemade pizza with simple ingredients.</p>
+    </div>
+    <div>
+        <h3 id="pasta">Chicken Pasta</h3>
+        <img src="images/chickenpasta.jpg" alt="Chicken Pasta">
+        <p>A quick and tasty pasta recipe perfect for family dinners.</p>
+    </div>
+</section>
+<section id="about">
+        <h2>About</h2>
+    <div>
+        <p>Welcome to Simple Recipes! We believe that cooking should be easy, fun, and enjoyable for everyone. Our goal is to share delicious recipes using simple ingredients and easy-to-follow instructions. Whether you are a beginner or love cooking, Simple Recipes is here to inspire you to create wonderful meals for your family and friends.</p>
+    </div>
+</section>
+<section id="contact">
+        <h2>Contact Us</h2>
+<form>
+    <label for="name">Name:</label>
+<input type="text" id="name" name="name" required>
+
+    <label for="email">Email:</label>
+<input type="email" id="email" name="email" required>
+
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" required></textarea>
+
+<button type="submit">Send Message</button>
+</form>
+</section>
+
+
+</body>
+</html>
