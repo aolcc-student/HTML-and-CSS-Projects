@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academy Cinemas</title>
+
+    <!-- BOOTSTRAP CSS -->
+    <link rel="stylesheet" href="bootstrap-5.2.3-dist/css/bootstrap.min.css">
+
+    <!-- CUSTOM CSS -->
+    <link rel="stylesheet" href="css/custom.css">
+    <link rel="stylesheet" href="css/custom-css-media.css">
+</head>
+
+<body>
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top">
+ <div class="container-fluid">
+
+    <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#cinemaNavbar"
+        aria-controls="cinemaNavbar"
+        aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+<div class="collapse navbar-collapse" id="cinemaNavbar">
+        <ul class="navbar-nav">
+            <li class="nav-item">
+                <a class="nav-link" href="#academycinemas">Academy Cinemas</a>
+            </li>
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle"
+                href="#" role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false">
+                Now Playing
+            </a>
+        <ul class="dropdown-menu">  
+            <li>
+                <a class="dropdown-item" href="#movies">Movies</a>
+            </li>
+        </ul>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="#tickets">Tickets</a>
+</li>
+            <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+
+  <!-- LOGO -->
+<header class="row">
+    <img src="Academy-Cinemas-Images-main/logo.png"
+    class="img-fluid footer-img"
+    alt="Academy Cinemas Logo">
+
+<!-- NOW PLAYING -->
+<section id="movies">
+    <h1>Now Playing</h1>
+
+<!-- BEN-HUR -->
+<div class="d-flex flex-row" id="ben-hur">
+    <div class="col-lg-5 mx-auto">
+    <img src="Academy-Cinemas-Images-main/ben-hur.jpg"
+    class="img-fluid"
+    alt="Ben-Hur">
+</div>
+
+<div class="card col-lg-5 mx-auto">
+<div class="card-body">
+    <h3 class="card-title">Ben-Hur</h3>
+<p class="lead">
+    After a Jewish prince is betrayed and sent into slavery
+    by a Roman friend in 1st-century Jerusalem, he regains
+    his freedom and comes back for revenge.
+    <br><br>
+    <b>Director:</b> William Wyler
+    <br><br>
+    <b>Starring:</b> Charlton Heston | Jack Hawkins |
+    Stephen Boyd
+</p>
+<!-- BEN-HUR SHOW TIMES -->
+    <h4 class="card-title">Show Times</h4>
+<div class="row">
+<div class="col">
+    <a class="btn btn-warning" href="#tickets" role="button">10:00 AM</a>
+    <a class="btn btn-warning" href="#tickets" role="button">11:30 AM</a>
+    <a class="btn btn-warning" href="#tickets" role="button">1:10 PM</a>
+    <a class="btn btn-warning" href="#tickets" role="button">2:30 PM</a>
+    <a class="btn btn-warning" href="#tickets" role="button">4:50 PM</a>
+    <a class="btn btn-warning" href="#tickets" role="button">8:00 PM</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- THE DAY THE EARTH STOOD STILL -->
+<div class="d-flex flex-row flex-wrap" id="earth-stood-still">
+
+<div class="col-lg-5 mx-auto">
+    <img src="Academy-Cinemas-Images-main/earth-stood-still.jpg"
+    class="img-fluid"
+    alt="The Day the Earth Stood Still">
+</div>
+
+<div class="card col-lg-5 mx-auto">
+<div class="card-body">
+    <h3 class="card-title">
+    The Day the Earth Stood Still
+    </h3>
+
+<p class="card-text">
+    An alien visitor arrives on Earth
+    with an important warning for humanity.
+    <br><br>
+    <b>Director:</b> Robert Wise
+    <br><br>
+    <b>Starring:</b> Michael Rennie |
+    Patricia Neal | Hugh Marlowe
+</p>
+
+    <h4 class="card-title">Show Times</h4>
+
+<div class="d-flex flex-wrap gap-2">
+    <a href="#tickets" class="btn btn-warning">10:00 AM</a>
+    <a href="#tickets" class="btn btn-warning">1:10 PM</a>
+    <a href="#tickets" class="btn btn-warning">4:50 PM</a>
+    <a href="#tickets" class="btn btn-warning">8:00 PM</a>
+</div>
+</div>
+</div>
+
+</div>
+
+<!-- VERTIGO -->
+<div class="d-flex flex-row flex-wrap mt-5" id="vertigo">
+
+<div class="col-lg-5 mx-auto">
+    <img src="Academy-Cinemas-Images-main/vertigo.jpg"
+    class="img-fluid"
+    alt="Vertigo Movie Poster">
+</div>
+
+<div class="card col-lg-5 mx-auto">
+<div class="card-body">
+    <h3 class="card-title">Vertigo</h3>
+
+<p class="card-text">
+    A former detective with a fear of heights
+    becomes obsessed with a mysterious woman.
+    <br><br>
+    <b>Director:</b> Alfred Hitchcock
+    <br><br>
+    <b>Starring:</b> James Stewart |
+    Kim Novak | Barbara Bel Geddes
+</p>
+
+    <h4 class="card-title">Show Times</h4>
+
+<div class="d-flex flex-wrap gap-2">
+    <a href="#tickets" class="btn btn-warning">10:00 AM</a>
+    <a href="#tickets" class="btn btn-warning">11:30 AM</a>
+    <a href="#tickets" class="btn btn-warning">2:30 PM</a>
+    <a href="#tickets" class="btn btn-warning">8:00 PM</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TICKETS -->
+<section>
+<div class="container spacer" id="tickets">
+    <h1>Tickets</h1>
+
+<div class="d-flex flex-row flex-wrap">
+
+<!-- CHOOSE MOVIE -->
+<div class="col">
+<div class="card">
+    <h5 class="card-title">Please select a movie</h5>
+<div class="card-body">
+<select class="form-select"
+    aria-label="Movie title selection">
+    <option selected>Select movie</option>
+    <option value="1">Ben-Hur</option>
+    <option value="2">The Day the Earth Stood Still</option>
+    <option value="3">Vertigo</option>
+</select>
+</div>
+</div>
+</div>
+
+<!-- CHOOSE SHOWTIME -->
+<div class="col">
+<div class="card">
+    <h5 class="card-title">Please select a showtime</h5>
+<div class="card-body">
+<select class="form-select"
+    aria-label="Showtime selection">
+    <option selected>Select showtime</option>
+    <option value="1">10:00 AM</option>
+    <option value="2">11:30 AM</option>
+    <option value="3">1:10 PM</option>
+    <option value="4">2:30 PM</option>
+    <option value="5">4:50 PM</option>
+    <option value="6">8:00 PM</option>
+</select>
+
+</div>
+</div> <!--Closes Showtime card-->
+</div> <!--Closes Showtime column-->
+
+<!-- NUMBER OF TICKETS -->
+<div class="col">
+<div class="card">
+    <h5 class="card-title">How many tickets?</h5>
+<div class="card-body">
+<input type="number"
+    class="form-control"
+        min="1"
+        max="10"
+        value="1"
+        aria-label="Number of tickets">
+</div>
+</div>
+</div>
+</div> <!--Closes three-card flex container-->
+
+<!-- BUY TICKETS BUTTON -->
+<div class="text-center">
+    <button type="button" class="btn yellow-btn">Buy Tickets</button>
+</div>
+
+</div> <!-- Closes Tickets container -->
+</section> <!-- Closes Tickets section -->
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="container spacer">
+        <h1>Contact Us!</h1>
+</section>
+
+<!-- CONTACT FORM -->
+<form>
+<div class="row">
+<div class="col">
+    <input type="text"
+    class="form-control"
+    placeholder="First Name">
+</div>
+<div class="col">
+    <input type="text"
+    class="form-control"
+    placeholder="Last Name">
+</div>
+</div>
+
+<div class="row">
+<div class="col">
+    <input type="email"
+    class="form-control"
+    placeholder="Email Address">
+</div>
+</div>
+
+<!-- CONTACT MESSAGE BOX -->
+<div class="row">
+<div class="col">
+        <textarea class="form-control"
+        rows="4"
+        placeholder="Type Message Here"></textarea>
+</div>
+</div>
+
+<div class="text-end">
+    <button type="submit" class="btn yellow-btn">
+    Submit
+    </button>
+</div>
+</form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="container">
+<div class="row align-items-center py-3">
+
+<p class="col-md-4 text-muted">
+&copy; Academy Cinemas
+</p>
+
+<div class="col-md-4 text-center">
+    <img src="Academy-Cinemas-Images-main/logo.png"
+    class="img-fluid footer-img"
+    alt="Academy Cinemas Logo">
+</div>
+
+    <ul class="nav col-md-4 justify-content-end">
+        <li class="nav-item">
+        <a class="nav-link" href="#movies">Now Playing</a>
+        </li>
+        <li class="nav-item">
+        <a class="nav-link" href="#tickets">Tickets</a>
+        </li>
+        <li class="nav-item">
+        <a class="nav-link" href="#contact">Contact</a>
+    </li>
+    </ul>
+</div>
+</div>
+
+</footer>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script src="bootstrap-5.2.3-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
