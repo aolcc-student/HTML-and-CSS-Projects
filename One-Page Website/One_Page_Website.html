@@ -2,6 +2,7 @@
 <html>
 <head>
 	<title>My One-Page Pet Shop Website</title>
+	<link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
 <nav>
@@ -18,17 +19,23 @@
 	<h2>Our Lovely Pets</h2>
 	<p>Meet some of our adorable pets!</p>
 
-	<img src="dogs.jpg"
-		alt="Adorable dogs playing together"
-		width="300">
-	<img src="dog1.jpeg"
-		alt="Lovable Golden Retriever"
-		width="300">
-	<img src="dog3.jpg"
-		alt="Adorable dogs playing together"
-		width="300">
-</section>
-<section id="video">
+	<img src="images/dogs.jpg" alt="Dogs playing together"
+	width="300" class="gallery-img">
+
+	<img src="images/dog1.jpeg" alt="Golden Retriever"
+	class="gallery-img"
+	style="width:200px; height:200px; object-fit: :cover;">
+
+	<img src="images/dog3.jpg" alt="Adorable dogs"
+	width="300" class="gallery-img">
+	</section>
+
+	<!-- Lightbox -->
+	<div id="lightbox" class="lightbox">
+	<span id="close-lightbox">&times;</span>
+	<img id="lightbox-image" alt="Enlarged pet photo">
+	</div>
+	<section id="video">
 	<h2>Watch Our Lovely Pets</h2>
 	<p>Enjoy this video about dogs!</p>
 
@@ -63,5 +70,6 @@ referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 	<p>&copy; 2026 My Pet Shop. All Rights Reserved.</p>
 	<p>Made with love for animals.</p>
 </footer>
+	<script src="JS/one_page_website.js"></script>
 </body>
 </html>
